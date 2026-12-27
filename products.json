@@ -1,0 +1,46 @@
+[
+  {
+    "categoria": "Perfumes",
+    "clave": "6290171072591",
+    "descripcion": "",
+    "id": 1,
+    "imagen": "images/prod_1.jpg",
+    "nombre": "9am Pour Femme AFNAN",
+    "precio": 600.0,
+    "tipo": "producto",
+    "unidad": "mL"
+  },
+  {
+    "categoria": "Uñas",
+    "clave": "000000001",
+    "descripcion": "",
+    "id": 3,
+    "imagen": "images/prod_3.jpg",
+    "nombre": "Drill",
+    "precio": 220.0,
+    "tipo": "producto",
+    "unidad": "Unidad"
+  },
+  {
+    "categoria": "Maquillaje",
+    "clave": "00000002",
+    "descripcion": "",
+    "id": 4,
+    "imagen": "images/prod_4.jpg",
+    "nombre": "Esponja para maquillaje en forma de huevitos",
+    "precio": 30.0,
+    "tipo": "producto",
+    "unidad": "Unidad"
+  },
+  {
+    "categoria": "Cabello",
+    "clave": "6958210712456",
+    "descripcion": "",
+    "id": 2,
+    "imagen": "images/prod_2.jpg",
+    "nombre": "Secador SONAR SN-245 11 in 1",
+    "precio": 640.0,
+    "tipo": "producto",
+    "unidad": "Unidad"
+  }
+]
